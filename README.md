@@ -54,5 +54,5 @@ Este projeto faz parte de um **desafio proposto pela DIO (Digital Innovation One
 ---
 
 
-![Modelo Relacional](ecommerceMOdelorelacional.png)
+![Modelo Relacional](EcommerceMOdeloRelacional.png)
 
